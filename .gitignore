@@ -1,0 +1,13 @@
+# Secrets: never commit the signing material
+app/keystore.properties
+*.p12
+*.jks
+*.keystore
+# Build output
+app/build/
+app/app/build/
+.gradle/
+local.properties
+*.apk
+*.aab
+.idea/

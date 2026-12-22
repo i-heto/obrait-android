@@ -1,0 +1,4 @@
+-keepattributes Signature
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-keep class com.heto.obrait.net.** { *; }
